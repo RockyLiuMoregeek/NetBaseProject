@@ -1,8 +1,7 @@
 using Microsoft.Data.SqlClient;
 using Microsoft.Extensions.Options;
-using MySqlConnector;
-using SME_supplychain.Extension;
-using SME_supplychain.Models;
+using BaseProject.Extension;
+using BaseProject.Models;
 using System.Data;
 using System.Text;
 
